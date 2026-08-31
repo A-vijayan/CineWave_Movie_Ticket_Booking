@@ -115,38 +115,49 @@ function printTicket() {
 }
 
 // Simulated Email Notification Modal
+// Simulated Email Notification Modal (US-008 Correspondence Rule Output)
 function showEmailNotificationModal() {
   if (!AppState.currentCase) return;
   const b = AppState.currentCase;
   const modalBody = document.getElementById('email-modal-body');
 
   modalBody.innerHTML = `
-    <div style="background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 20px; font-family: sans-serif;">
+    <div style="background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 22px; font-family: 'Plus Jakarta Sans', sans-serif;">
       <div style="border-bottom: 1px solid var(--border-color); padding-bottom: 12px; margin-bottom: 16px;">
-        <div style="font-size: 0.85rem; color: var(--text-muted);">From: <strong>notifications@cinewave-entertainment.com</strong></div>
-        <div style="font-size: 0.85rem; color: var(--text-muted);">To: <strong>${b.customer.email}</strong></div>
-        <div style="font-size: 0.85rem; color: var(--text-muted);">Subject: <strong style="color: var(--accent-primary);">Booking Confirmed: ${b.movie.title} [${b.caseId}]</strong></div>
+        <div style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 4px;">From: <strong>notifications@cinewave-entertainment.com</strong></div>
+        <div style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 4px;">To: <strong>${b.customer.email}</strong></div>
+        <div style="font-size: 0.9rem; color: #fff;">Subject: <strong style="color: var(--accent-primary);">Movie Ticket Booking Confirmed - [${b.caseId}]</strong></div>
       </div>
-      <div>
-        <p style="margin-bottom: 12px;">Dear <strong>${b.customer.name}</strong>,</p>
-        <p style="margin-bottom: 14px; color: var(--text-secondary);">Your movie tickets for <strong>${b.movie.title}</strong> have been confirmed by the CineWave Ticketing System!</p>
+      <div style="font-size: 0.9rem; color: var(--text-primary); line-height: 1.6;">
+        <p style="margin-bottom: 12px; font-weight: 700; color: #fff;">Dear ${b.customer.name},</p>
+        <p style="margin-bottom: 16px; color: var(--text-secondary);">Your movie ticket booking has been successfully confirmed.</p>
         
-        <div style="background: rgba(255,255,255,0.05); padding: 14px; border-radius: var(--radius-sm); margin-bottom: 16px; font-size: 0.9rem;">
-          <div>🏢 <strong>Theatre:</strong> ${b.theatre.name}, ${b.theatre.city}</div>
-          <div>🎥 <strong>Screen:</strong> ${b.showtime.screen} (${b.showtime.experience})</div>
-          <div>📅 <strong>Date & Time:</strong> ${b.showtime.date} at ${b.showtime.time}</div>
-          <div>💺 <strong>Seats:</strong> ${b.seats.map(s=>s.seatId).join(', ')}</div>
-          <div>💳 <strong>Total Paid:</strong> ₹${b.pricing.total} (${b.payment.method})</div>
-          <div>🔑 <strong>Case ID:</strong> ${b.caseId}</div>
+        <div style="background: rgba(255,255,255,0.04); border: 1px solid var(--border-color); padding: 16px; border-radius: var(--radius-sm); margin-bottom: 16px;">
+          <div style="font-weight: 700; color: var(--accent-primary); margin-bottom: 10px; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.5px;">Dynamic Breakdown:</div>
+          <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.88rem;">
+            <li>🏷️ <strong>Case ID:</strong> <span style="font-family: monospace; font-weight: 700; color: #fff;">${b.caseId}</span></li>
+            <li>🎬 <strong>Movie Name:</strong> <strong style="color: #fff;">${b.movie.title}</strong></li>
+            <li>📅 <strong>Show Date & Time:</strong> ${b.showtime.date} at ${b.showtime.time}</li>
+            <li>🎟️ <strong>Number of Tickets:</strong> ${b.seats.length} Ticket(s)</li>
+            <li>💺 <strong>Seat Numbers:</strong> <strong style="color: var(--accent-primary);">${b.seats.map(s => s.seatId).join(', ')}</strong></li>
+            <li>💳 <strong>Total Cost:</strong> <strong style="color: var(--success);">₹${b.pricing.total}</strong></li>
+          </ul>
         </div>
 
-        <p style="font-size: 0.8rem; color: var(--text-muted);">Please present your Digital QR Code ticket at the cinema turnstiles. Enjoy your show!</p>
+        <p style="font-size: 0.83rem; color: var(--text-secondary); margin-bottom: 12px; background: rgba(245, 158, 11, 0.1); border-left: 3px solid var(--warning); padding: 8px 12px; border-radius: 4px;">
+          📌 <strong>Instructions:</strong> Please arrive at the theatre before show time and present your booking details at entry.
+        </p>
+
+        <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 16px; border-top: 1px solid var(--border-color); padding-top: 12px;">
+          <strong>Sign-off:</strong> Thank you for choosing our services. Enjoy your movie! — <em>CineWave Entertainment Booking Support Team</em>
+        </p>
       </div>
     </div>
   `;
 
   document.getElementById('email-modal').classList.add('active');
 }
+
 
 function closeEmailModal() {
   document.getElementById('email-modal').classList.remove('active');
