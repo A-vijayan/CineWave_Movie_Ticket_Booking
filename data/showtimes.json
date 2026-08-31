@@ -1,0 +1,238 @@
+[
+  {
+    "id": "SHOW-101",
+    "movieId": "MOV-101",
+    "theatreId": "THTR-01",
+    "screen": "Audi 1 (IMAX Laser)",
+    "time": "10:30 AM",
+    "date": "2026-08-31",
+    "experience": "IMAX 3D",
+    "pricing": {
+      "standard": 190,
+      "premium": 250,
+      "vip": 380
+    },
+    "occupiedSeats": [
+      "A1",
+      "A2",
+      "C5",
+      "C6",
+      "E4"
+    ]
+  },
+  {
+    "id": "SHOW-102",
+    "movieId": "MOV-101",
+    "theatreId": "THTR-01",
+    "screen": "Audi 1 (IMAX Laser)",
+    "time": "02:15 PM",
+    "date": "2026-08-31",
+    "experience": "IMAX 3D",
+    "pricing": {
+      "standard": 200,
+      "premium": 280,
+      "vip": 400
+    },
+    "occupiedSeats": [
+      "B3",
+      "B4",
+      "D1",
+      "D2",
+      "A3",
+      "A4"
+    ]
+  },
+  {
+    "id": "SHOW-103",
+    "movieId": "MOV-101",
+    "theatreId": "THTR-02",
+    "screen": "Luxe Screen 2",
+    "time": "06:45 PM",
+    "date": "2026-08-31",
+    "experience": "Dolby Atmos",
+    "pricing": {
+      "standard": 180,
+      "premium": 240,
+      "vip": 350
+    },
+    "occupiedSeats": [
+      "B1",
+      "B2",
+      "C3",
+      "C4"
+    ]
+  },
+  {
+    "id": "SHOW-104",
+    "movieId": "MOV-102",
+    "theatreId": "THTR-01",
+    "screen": "Audi 2 (4K Laser)",
+    "time": "11:00 AM",
+    "date": "2026-08-31",
+    "experience": "4K Laser",
+    "pricing": {
+      "standard": 170,
+      "premium": 220,
+      "vip": 320
+    },
+    "occupiedSeats": [
+      "D4",
+      "D5"
+    ]
+  },
+  {
+    "id": "SHOW-105",
+    "movieId": "MOV-102",
+    "theatreId": "THTR-03",
+    "screen": "Screen 3",
+    "time": "04:30 PM",
+    "date": "2026-08-31",
+    "experience": "Dolby Atmos",
+    "pricing": {
+      "standard": 160,
+      "premium": 210,
+      "vip": 300
+    },
+    "occupiedSeats": [
+      "A1",
+      "A2"
+    ]
+  },
+  {
+    "id": "SHOW-106",
+    "movieId": "MOV-103",
+    "theatreId": "THTR-03",
+    "screen": "Audi 4 (4DX)",
+    "time": "03:00 PM",
+    "date": "2026-08-31",
+    "experience": "4DX",
+    "pricing": {
+      "standard": 210,
+      "premium": 270,
+      "vip": 390
+    },
+    "occupiedSeats": [
+      "C3",
+      "C4"
+    ]
+  },
+  {
+    "id": "SHOW-107",
+    "movieId": "MOV-103",
+    "theatreId": "THTR-04",
+    "screen": "Screen 1",
+    "time": "07:15 PM",
+    "date": "2026-08-31",
+    "experience": "Dolby 7.1",
+    "pricing": {
+      "standard": 150,
+      "premium": 190,
+      "vip": 280
+    },
+    "occupiedSeats": [
+      "B2",
+      "B3",
+      "D8"
+    ]
+  },
+  {
+    "id": "SHOW-108",
+    "movieId": "MOV-104",
+    "theatreId": "THTR-02",
+    "screen": "Screen 1 (VIP Lounge)",
+    "time": "01:15 PM",
+    "date": "2026-08-31",
+    "experience": "Dolby Atmos",
+    "pricing": {
+      "standard": 180,
+      "premium": 230,
+      "vip": 340
+    },
+    "occupiedSeats": [
+      "F1",
+      "F2"
+    ]
+  },
+  {
+    "id": "SHOW-109",
+    "movieId": "MOV-104",
+    "theatreId": "THTR-01",
+    "screen": "Audi 5",
+    "time": "08:00 PM",
+    "date": "2026-08-31",
+    "experience": "IMAX 3D",
+    "pricing": {
+      "standard": 220,
+      "premium": 300,
+      "vip": 450
+    },
+    "occupiedSeats": [
+      "E1",
+      "E2"
+    ]
+  },
+  {
+    "id": "SHOW-110",
+    "movieId": "MOV-105",
+    "theatreId": "THTR-02",
+    "screen": "Screen 3",
+    "time": "11:30 AM",
+    "date": "2026-08-31",
+    "experience": "Dolby 7.1",
+    "pricing": {
+      "standard": 140,
+      "premium": 180,
+      "vip": 260
+    },
+    "occupiedSeats": [
+      "A3",
+      "A4",
+      "D8"
+    ]
+  },
+  {
+    "id": "SHOW-111",
+    "movieId": "MOV-105",
+    "theatreId": "THTR-04",
+    "screen": "Royale Audi 2",
+    "time": "06:00 PM",
+    "date": "2026-08-31",
+    "experience": "Dolby Atmos",
+    "pricing": {
+      "standard": 150,
+      "premium": 190,
+      "vip": 270
+    },
+    "occupiedSeats": []
+  },
+  {
+    "id": "SHOW-112",
+    "movieId": "MOV-106",
+    "theatreId": "THTR-01",
+    "screen": "Audi 3 (Dolby Cinema)",
+    "time": "10:00 AM",
+    "date": "2026-08-31",
+    "experience": "Dolby Atmos",
+    "pricing": {
+      "standard": 180,
+      "premium": 240,
+      "vip": 360
+    },
+    "occupiedSeats": []
+  },
+  {
+    "id": "SHOW-113",
+    "movieId": "MOV-106",
+    "theatreId": "THTR-03",
+    "screen": "Screen 1",
+    "time": "07:30 PM",
+    "date": "2026-08-31",
+    "experience": "4K Laser",
+    "pricing": {
+      "standard": 160,
+      "premium": 210,
+      "vip": 310
+    },
+    "occupiedSeats": []
+  }
+]

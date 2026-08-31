@@ -1,0 +1,26 @@
+{
+  "name": "cinewave-movie-ticket-booking",
+  "version": "1.0.0",
+  "description": "CineWave Entertainment Movie Ticket Booking Management Application aligned with Pega Case Management Lifecycle & Data Modeling.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "pega",
+    "movie-ticket-booking",
+    "case-management",
+    "cinewave",
+    "data-modeling"
+  ],
+  "author": "CineWave Team",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.4"
+  }
+}
